@@ -1,0 +1,64 @@
+body{
+  padding-left: 25px;
+  padding-top: 25px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: bisque;
+}
+
+.card {
+  background-color: rgb(244, 247, 247);
+  width: 250px;
+  height: 300px;
+  scroll-snap-align: 5;
+  stroke-width: 5px;
+  border-radius: 15px;
+  align-items: center;
+  outline-style: dashed;
+  -webkit-text-stroke-color: black;
+  outline-width: 2px;
+  transition: width 2s, height 2s;
+}
+
+.card:hover {
+  transition: width 2s, height 2s;
+}
+
+.imgf {
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  width: 250px;
+  height: 175px;
+}
+
+.buy {
+  outline: none;
+  padding-top: ;
+  background-color: rgb(134, 240, 92);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.g {
+  text-decoration-color: aliceblue;
+  -moz-text-decoration-color: aliceblue;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  text-decoration: none;
+}
+
+a {
+
+  text-decoration: none;
+}
+
+.buy:focus {
+    outline: none;
+}
+
+.buy:focus-visible {
+    outline: none;
+}
+
+.mty {
+  padding-left: 15px;
+  padding-top: 15px;
+}
